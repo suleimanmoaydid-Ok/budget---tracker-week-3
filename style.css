@@ -1,0 +1,180 @@
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap');
+
+/* General page styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f3f6fa;
+    color: #263445;
+    margin: 0;
+    padding: 25px 20px;
+    line-height: 1.6;
+}
+
+/* Main heading */
+h1 {
+    font-family: 'Poppins', sans-serif;
+    color: #142d4e;
+    background-color: white;
+    padding: 25px;
+    margin: 0 auto 10px;
+    max-width: 1000px;
+    border-radius: 10px;
+    border-left: 6px solid #16a085;
+}
+
+/* Introduction */
+body > p {
+    max-width: 1000px;
+    margin: 0 auto 25px;
+    color: #64748b;
+}
+
+/* Section styling */
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 1000px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+/* Section headings */
+h2 {
+    font-family: 'Poppins', sans-serif;
+    color: #142d4e;
+    margin-top: 0;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: 600;
+    color: #334155;
+}
+
+input,
+select {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background-color: white;
+}
+
+/* Input focus selector */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #16a085;
+    box-shadow: 0 0 0 3px rgba(22, 160, 133, 0.12);
+}
+
+/* Button styling */
+button {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    background-color: #16a085;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #12806b;
+}
+
+/* Expense table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th,
+td {
+    border: 1px solid #e2e8f0;
+    padding: 14px;
+    text-align: left;
+}
+
+/* Table header */
+thead {
+    background-color: #142d4e;
+    color: white;
+}
+
+/* Alternating table rows */
+tbody tr:nth-child(even) {
+    background-color: #f3f6fa;
+}
+
+/* Table row hover effect */
+tbody tr:hover {
+    background-color: #e5f5f1;
+}
+
+/* Descendant selector */
+.expenses td {
+    color: #334155;
+}
+
+/* Details section */
+details {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1000px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: #142d4e;
+}
+
+/* Video styling */
+iframe {
+    max-width: 100%;
+    border: none;
+    border-radius: 10px;
+}
+
+/* Small screen styling */
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    th,
+    td {
+        padding: 8px 5px;
+        font-size: 13px;
+    }
+}
